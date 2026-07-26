@@ -1,10 +1,19 @@
+"""
+Quantitative savings dashboard (deliverable #3). Reads the shared SQLite event log
+and plots baseline vs AI-driven energy consumption and comfort (PMV) over the run,
+plus a headline percentage-reduction figure.
+
+Run with: streamlit run dashboard/dashboard.py
+"""
+
 import sys
+from pathlib import Path
 
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-sys.path.insert(0, "../src")
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 from config import TOPIC_STATE_SUMMARY, TOPIC_ERRORS  # noqa: E402
 from logger_store import fetch_events  # noqa: E402
 

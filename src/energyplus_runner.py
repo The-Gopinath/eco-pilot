@@ -94,7 +94,9 @@ class EnergyPlusRunner:
 
     def run(self):
         state = self.api.state_manager.new_state()
-        self.api.runtime.callback_end_of_zone_timestep_after_zone_reporting(state, self._on_end_of_zone_timestep)
+        for var_name, key in ZONE_VARIABLES.values():
+            self.api.exchange.request_variable(state, var_name, key)
+        self.api.runtime.callback_end_zone_timestep_after_zone_reporting(state, self._on_end_of_zone_timestep)
         args = [
             "-w", self.epw_path,
             "-d", self.output_dir,

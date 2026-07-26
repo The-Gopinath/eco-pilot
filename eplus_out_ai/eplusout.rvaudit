@@ -1,0 +1,16 @@
+ ReadVarsESO
+ processing:models\baseline.rvi
+ input file:eplus_out_ai\eplusout.eso
+ output file:eplus_out_ai\eplusout.csv
+ getting all vars from:eplus_out_ai\eplusout.eso
+  number variables requested for output=          75
+ ReadVars Run Time=00hr 00min  0.05sec
+ ReadVarsESO program completed successfully.
+ ReadVarsESO
+ processing:models\baseline.mvi
+ input file:eplus_out_ai\eplusout.mtr
+ output file:eplus_out_ai\eplusmtr.csv
+ getting all vars from:eplus_out_ai\eplusout.mtr
+  number variables requested for output=          36
+ ReadVars Run Time=00hr 00min  0.03sec
+ ReadVarsESO program completed successfully.
