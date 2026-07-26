@@ -1,4 +1,5 @@
-# Autonomous Building — EnergyPlus x Local LLM x MCP Closed Loop
+This is not just AI built app. This was built with event driven architecture and we call llm only when the specific threshold is reached, thus saving the tokens, Making huge token optimization. LLm is also used to respond with output execution plan.
+
 
 Event-driven Physical AI proof-of-concept. EnergyPlus streams sensor telemetry over
 MQTT, a state aggregator windows it into control-interval summaries, a local LLM agent
@@ -86,5 +87,7 @@ dashboard/
 docs/
   architecture.md               system architecture document (deliverable #4)
 models/
-  baseline.idf, weather.epw        (you provide these)
+  baseline.idf, weather.epw        
 ```
+
+Thanks for visiting
