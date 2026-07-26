@@ -1,4 +1,4 @@
-This is not just AI built app. This was built with event driven architecture and we call llm only when the specific threshold is reached, thus saving the tokens, Making huge token optimization. LLm is also used to respond with output execution plan.
+This is not just a AI built app. This is a system with driven architecture and we call LLM only when the specific threshold is reached, thus saving the tokens, Making huge token optimization. LLm is also used to respond with output execution plan.
 
 
 Event-driven Physical AI proof-of-concept. EnergyPlus streams sensor telemetry over
